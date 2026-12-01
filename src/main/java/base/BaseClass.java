@@ -28,6 +28,9 @@ public class BaseClass
 
         System.out.println("To Launch the application");
 
+        String str=driver.getTitle();
+
+        System.out.println(str);
 
     }
 
